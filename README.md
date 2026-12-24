@@ -1,3 +1,5 @@
+> **Repository context:** This repository is a fork of [awslabs/agentcore-samples](https://github.com/awslabs/agentcore-samples). The documentation below describes the upstream project. Fork ownership alone does not establish authorship of its implementation.
+
 <div align="center">
   <div>
     <a href="https://aws.amazon.com/bedrock/agentcore/">
